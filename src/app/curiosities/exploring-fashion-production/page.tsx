@@ -61,7 +61,7 @@ export default function ExploringFashionProductionPage() {
           cliente
         </li>
       </ul>
-      <div className="flex flex-col gap-4 my-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {SECTIONS.map((section) => (
           <TopicCard slug={section.slug} key={section.slug}>
             <TopicCard.Title>{section.title}</TopicCard.Title>
