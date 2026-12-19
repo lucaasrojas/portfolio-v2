@@ -1,5 +1,5 @@
-import SectionHeader from '@/components/ui/SectionHeader'
-import { techStack } from '@/data/portfolio'
+import SectionHeader from '@/components/ui/SectionHeader';
+import { techStack } from '@/data/portfolio';
 
 export default function TechStack() {
   return (
@@ -8,6 +8,7 @@ export default function TechStack() {
         <SectionHeader index="01" title="Tech Stack" />
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+          {/* TODO: Create card and add animation on hover to increase size */}
           {techStack.map((tech) => (
             <div
               key={tech.name}
@@ -22,5 +23,5 @@ export default function TechStack() {
         </div>
       </div>
     </section>
-  )
+  );
 }

@@ -109,10 +109,9 @@ export default function Apps() {
                     </div>
 
                     {/* Icon + Title */}
-                    {app.icon && (
-                      <span className="text-3xl mb-3 block">{app.icon}</span>
-                    )}
-                    <h3 className="font-display font-bold text-lg text-[var(--text-primary)] mb-2">
+
+                    <h3 className="font-display font-bold text-lg text-[var(--text-primary)] mb-2 flex gap-2">
+                      {app.icon && <span className="text-3xl">{app.icon}</span>}
                       {app.title}
                     </h3>
                     <p className="text-[var(--text-muted)] text-sm leading-relaxed flex-1 mb-4">
@@ -120,7 +119,7 @@ export default function Apps() {
                     </p>
 
                     {/* Tags */}
-                    <div className="flex flex-wrap gap-1.5 mb-4">
+                    {/* <div className="flex flex-wrap gap-1.5 mb-4">
                       {app.tags.map((tag) => (
                         <span
                           key={tag}
@@ -129,7 +128,7 @@ export default function Apps() {
                           {tag}
                         </span>
                       ))}
-                    </div>
+                    </div> */}
 
                     {/* CTA — only for internal apps */}
                     {app.internal && app.href && (
@@ -139,6 +138,17 @@ export default function Apps() {
                       >
                         Abrir app <ArrowRight size={12} />
                       </Link>
+                    )}
+                    {app.href && !app.internal && (
+                      <a
+                        href={app.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 font-mono text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                        aria-label="Open app"
+                      >
+                        Ver <ExternalLink size={15} />
+                      </a>
                     )}
                   </div>
                 );

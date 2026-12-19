@@ -13,16 +13,11 @@ export const siteConfig = {
 };
 
 export const techStack: TechItem[] = [
-  { name: 'React', icon: '⚛️' },
   { name: 'Next.js', icon: '▲' },
   { name: 'TypeScript', icon: '🔷' },
-  { name: 'Redux / Context / Zustand', icon: '🔄' },
   { name: 'Tailwind CSS', icon: '🎨' },
-  { name: 'shadcn/ui', icon: '🧩' },
-  { name: 'Figma / UX·UI', icon: '✏️' },
-  { name: 'Vitest / Jest', icon: '🧪' },
-  { name: 'AWS', icon: '☁️' },
-  { name: 'Node.js', icon: '🟢' },
+  { name: 'UX·UI', icon: '✏️' },
+  { name: 'AI', icon: '🤖' },
 ];
 
 export const experience: Experience[] = [
@@ -93,6 +88,32 @@ export const apps: App[] = [
   //   icon: '📡',
   // },
   {
+    slug: 'task-comments-navigator',
+    title: 'Task Comments Navigator - VSCode Extension',
+    description:
+      'Extension para VS Code el cual facilita la navegación entre comentarios en el código.',
+    longDescription: '',
+    status: 'live',
+    tags: [''],
+    href: 'https://marketplace.visualstudio.com/items?itemName=iamlucrojas.task-comments-navigator',
+    repo: '',
+    internal: false,
+    icon: '✔️',
+  },
+  {
+    slug: 'rayo-dolarizador-extension',
+    title: 'Rayo Dolarizador - Chrome Extension',
+    description:
+      'Extension para VS Code cotiza el precio de un producto en MercadoLibre a dólares.',
+    longDescription: '',
+    status: 'live',
+    tags: [''],
+    href: 'https://chromewebstore.google.com/detail/rayo-dolarizador/fcdnboklmgalmpcohbiolfjjlggkclaf?hl=en-US',
+    repo: '',
+    internal: false,
+    icon: '⚡',
+  },
+  {
     slug: 'morse-code-trainer',
     title: 'Morse Trainer',
     description: 'Entrenador de código Morse con repetición espaciada.',
@@ -124,7 +145,7 @@ export const apps: App[] = [
       'Generador de mensajes para WhatsApp con plantillas y automatización.',
     longDescription:
       'App para crear y enviar mensajes de WhatsApp de forma rápida y eficiente.',
-    status: 'wip',
+    status: 'live',
     tags: ['React', 'TypeScript', 'Tailwind CSS'],
     href: '/apps/wpp-generator',
     repo: 'https://github.com/lucaasrojas/wpp-generator',

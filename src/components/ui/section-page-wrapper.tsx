@@ -26,7 +26,7 @@ export const SectionPageWrapper = ({
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-6 py-16">
+    <div className="max-w-4xl mx-auto px-6 py-16 w-full ">
       <Link
         href="#"
         onClick={handleBack}
@@ -38,11 +38,10 @@ export const SectionPageWrapper = ({
       <h1 className="font-display font-bold text-5xl text-[var(--text-primary)] mb-4">
         {title}
       </h1>
-      <p className="text-[var(--text-muted)] text-base leading-relaxed max-w-xl">
+      <p className="text-[var(--text-muted)] text-base leading-relaxed max-w-4xl">
         {description}{' '}
       </p>
-
-      {children}
+      <div className="mt-8">{children}</div>
     </div>
   );
 };
