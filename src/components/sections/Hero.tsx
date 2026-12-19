@@ -5,10 +5,11 @@ import { Download } from 'lucide-react';
 
 const marqueeItems = [
   'Frontend Developer',
-  'React · Next.js · TypeScript',
   'Buenos Aires',
   'Self-taught',
-  'Since 2018',
+  'Problem Solver',
+  'Coffee drinker',
+  'AI Enthusiast',
 ];
 
 export default function Hero() {
@@ -21,6 +22,7 @@ export default function Hero() {
             {/* Left: Text */}
             <div className="flex flex-col gap-6">
               {/* Hello pill */}
+              {/* TODO: Fill animations on hover */}
               <div className="inline-flex items-center gap-2 border border-[var(--text-primary)] rounded-full px-4 py-1.5 w-fit">
                 <span className="text-sm">✳</span>
                 <span className="font-mono text-xs font-semibold text-[var(--text-primary)] tracking-wider">
@@ -34,9 +36,7 @@ export default function Hero() {
                   Hi, I&apos;m
                 </p>
                 <h1 className="font-display font-bold text-6xl md:text-7xl leading-[1.05] text-[var(--text-primary)]">
-                  Lucas
-                  <br />
-                  Rojas
+                  Lucas Rojas
                 </h1>
               </div>
 
@@ -47,9 +47,20 @@ export default function Hero() {
 
               {/* Bio */}
               <p className="text-[var(--text-muted)] leading-relaxed text-sm max-w-sm">
-                Developer desde {siteConfig.since}. Self-taught. Apasionado por
-                construir interfaces que mezclan buen código con buen diseño.{' '}
-                <span>☕</span>
+                ☕ Solving problems since {siteConfig.since}. Self-taught.
+                <p className="text-[var(--text-muted)] leading-relaxed text-sm max-w-sm">
+                  📍 {siteConfig.location}
+                </p>
+                <a
+                  href="https://www.linkedin.com/in/lucaasrojas/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                >
+                  <p className="text-[var(--text-muted)] leading-relaxed text-sm max-w-sm">
+                    📞 click me to talk
+                  </p>
+                </a>
               </p>
 
               {/* CTAs */}
@@ -66,81 +77,13 @@ export default function Hero() {
                   href="#apps"
                   className="inline-flex items-center gap-2 border border-[var(--border-dark)] text-[var(--text-secondary)] font-mono text-sm px-5 py-2.5 rounded-full hover:border-[var(--text-primary)] hover:text-[var(--text-primary)] transition-colors"
                 >
-                  Ver apps →
+                  Inventions →
                 </a>
               </div>
             </div>
 
             {/* Right: Photo + badge */}
-            <div className="flex justify-center md:justify-end">
-              <div className="relative">
-                {/* Rotating badge */}
-                <div className="absolute -top-6 -right-6 z-10">
-                  <div className="relative w-24 h-24">
-                    <svg
-                      viewBox="0 0 100 100"
-                      className="w-full h-full animate-spin-slow"
-                    >
-                      <defs>
-                        <path
-                          id="circle"
-                          d="M 50,50 m -30,0 a 30,30 0 1,1 60,0 a 30,30 0 1,1 -60,0"
-                        />
-                      </defs>
-                      <text
-                        className="fill-[var(--text-primary)]"
-                        fontSize="9.5"
-                        fontFamily="monospace"
-                        fontWeight="600"
-                        letterSpacing="2"
-                      >
-                        <textPath href="#circle">
-                          AVAILABLE FOR NEW PROJECTS ✦
-                        </textPath>
-                      </text>
-                    </svg>
-                    {/* Center arrow */}
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <span className="text-[var(--text-primary)] text-lg font-bold">
-                        ↗
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Photo in arch shape */}
-                <div
-                  className="relative w-64 h-80 md:w-72 md:h-88   border-4 border-[var(--accent)] bg-[var(--bg-surface)]"
-                  style={{ borderRadius: '999px 999px 0 0' }}
-                >
-                  {/* Placeholder */}
-                  {/* <div className="w-full h-full bg-[var(--bg-surface)] flex items-center justify-center">
-                    <div className="text-center text-[var(--text-muted)]">
-                      <div className="text-5xl mb-2">👤</div>
-                      <p className="font-mono text-xs">profile_pic.jpg</p>
-                      <p className="font-mono text-xs opacity-60">public/assets/</p>
-                    </div>
-                  </div> */}
-                  {/* Swap placeholder with real image: */}
-                  <div className="w-full h-[24rem] bottom-[2px] absolute">
-                    <Image
-                      src="/assets/profile_pic.png"
-                      alt="Lucas Rojas"
-                      fill
-                      className="object-cover"
-                      priority
-                    />
-                  </div>
-                </div>
-
-                {/* Location badge */}
-                <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-[var(--bg-card)] border border-[var(--border)] rounded-full px-4 py-1.5 shadow-sm whitespace-nowrap">
-                  <span className="font-mono text-xs text-[var(--text-muted)]">
-                    📍 {siteConfig.location}
-                  </span>
-                </div>
-              </div>
-            </div>
+            {/* <HeroPhoto /> */}
           </div>
         </div>
       </div>
